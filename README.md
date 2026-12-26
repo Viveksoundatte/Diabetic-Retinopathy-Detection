@@ -20,5 +20,4 @@ using deep learning techniques.
 ## Classes
 - No DR
 - Mild DR
-- Moderate DR
-- Severe DR
+
